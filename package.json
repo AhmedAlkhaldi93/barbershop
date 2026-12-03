@@ -1,0 +1,8 @@
+{
+  "name": "barbershop-booking",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "node --env-file=.env dev-server.js" },
+  "dependencies": { "@neondatabase/serverless": "^1.0.0" },
+  "engines": { "node": ">=20.6" }
+}

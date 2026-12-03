@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Book an appointment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Figtree:wght@400;500;600&family=El+Messiri:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header id="header"></header>
+<main>
+<div class="wrap section booking">
+  <h1><span data-t>Book an appointment</span></h1>
+  <div class="done" id="done" hidden></div>
+  <div class="book-cols">
+    <div>
+      <section><h2><span data-t>Choose a service</span></h2><div id="services"></div></section>
+      <section><h2><span data-t>Choose a day and time</span></h2>
+        <div class="when"><div id="calendar"></div><div id="slots" aria-live="polite"></div></div>
+        <ul class="legend"><li class="free"><span data-t>Available</span></li><li class="selected"><span data-t>Selected</span></li><li class="booked"><span data-t>Booked</span></li><li class="off"><span data-t>Unavailable</span></li></ul>
+      </section>
+      <section><h2><span data-t>Your details</span></h2>
+        <form id="details">
+          <label><span data-t>Full name</span><input name="name" required minlength="2" maxlength="80" autocomplete="name"></label>
+          <label><span data-t>Email address</span><input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+          <label><span data-t>Phone number</span><input name="phone" type="tel" required maxlength="30" autocomplete="tel"></label>
+          <label><span data-t>Notes (optional)</span><textarea name="notes" maxlength="500" rows="3"></textarea></label>
+          <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="hint"><span data-t>We use these details only to manage your appointment.</span></p>
+          <button class="btn gold"><span data-t>Review booking</span></button>
+        </form>
+      </section>
+    </div>
+    <aside class="summary" id="summary"></aside>
+  </div>
+</div>
+</main>
+<footer id="footer"></footer>
+<script type="module" src="js/booking.js"></script>
+</body>
+</html>

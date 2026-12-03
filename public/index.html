@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Figtree:wght@400;500;600&family=El+Messiri:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header id="header"></header>
+<main>
+<section class="hero" id="hero">
+  <div class="wrap hero-in">
+    <div>
+      <h1 id="hero-name"><span data-t>Barbershop</span></h1>
+      <p id="hero-text"></p>
+      <a class="btn gold" href="book.html"><span data-t>Book an Appointment</span></a>
+    </div>
+    <aside class="window" id="next" aria-live="polite"></aside>
+  </div>
+</section>
+<section class="section dark" id="services">
+  <div class="wrap"><h2><span data-t>Services and prices</span></h2><ul class="services" id="service-list"></ul></div>
+</section>
+<section class="section wrap about" id="about">
+  <h2><span data-t>About Us</span></h2><p id="about-text"></p>
+</section>
+<section class="section wrap" id="work">
+  <div class="head"><h2><span data-t>Recent cuts</span></h2><a href="gallery.html"><span data-t>See the full gallery</span></a></div>
+  <div class="shots" id="home-gallery"></div>
+</section>
+<section class="section cta">
+  <div class="wrap"><h2 data-t>Your chair is waiting</h2><p data-t>Choose a time that suits you. It takes less than a minute.</p><a class="btn" href="book.html" data-t>Book an Appointment</a></div>
+</section>
+<section class="section dark" id="contact">
+  <div class="wrap contact">
+    <div><h2><span data-t>Contact</span></h2><dl id="contact-list"></dl><a class="btn gold" href="book.html"><span data-t>Book an Appointment</span></a></div>
+    <div class="map" id="map"></div>
+  </div>
+</section>
+</main>
+<footer id="footer"></footer>
+<script type="module" src="js/home.js"></script>
+</body>
+</html>
