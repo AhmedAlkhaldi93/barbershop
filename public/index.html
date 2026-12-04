@@ -4,46 +4,170 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+
 <title>Home</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Figtree:wght@400;500;600&family=El+Messiri:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="css/styles.css">
+
+<style>
+/* الصورة الإضافية فوق صورة الغلاف */
+.hero {
+  position: relative;
+}
+
+/* رابط الصورة الجديدة */
+.hero-extra-link {
+  position: absolute;
+  top: 13.5%;
+  right: 37%;
+  z-index: 5;
+  display: block;
+  pointer-events: none;
+  cursor: default;
+}
+
+/* الصورة الجديدة */
+.hero-extra-image {
+  display: block;
+  width: 420px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.hero-extra-link:hover .hero-extra-image {
+  transform: scale(1.05);
+}
+
+/* الهاتف */
+@media (max-width: 768px) {
+  .hero-extra-link {
+    top: 15px;
+    right: 15px;
+  }
+
+  .hero-extra-image {
+    width: 110px;
+  }
+}
+</style>
+
 </head>
+
 <body>
+
 <header id="header"></header>
+
 <main>
+
+<!-- HERO SECTION -->
 <section class="hero" id="hero">
+
+  <!-- الصورة الجديدة فوق الغلاف -->
+  <a
+    href="https://ibb.co/SwqMHFc7"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="hero-extra-link"
+  >
+    <img
+      src="https://i.ibb.co/CKxY4R6s/Barber-s-Confident-Tool-Portrait-2.png"
+      class="hero-extra-image"
+      alt="Barber"
+    >
+  </a>
+
   <div class="wrap hero-in">
+
     <div>
-      <h1 id="hero-name"><span data-t>Barbershop</span></h1>
+      <h1 id="hero-name">
+        <span data-t>Barbershop</span>
+      </h1>
+
       <p id="hero-text"></p>
-      <a class="btn gold" href="book.html"><span data-t>Book an Appointment</span></a>
+
+      <a class="btn gold" href="book.html">
+        <span data-t>Book an Appointment</span>
+      </a>
     </div>
+
     <aside class="window" id="next" aria-live="polite"></aside>
+
+  </div>
+
+</section>
+
+<!-- SERVICES -->
+<section class="section dark" id="services">
+  <div class="wrap">
+    <h2><span data-t>Services and prices</span></h2>
+    <ul class="services" id="service-list"></ul>
   </div>
 </section>
-<section class="section dark" id="services">
-  <div class="wrap"><h2><span data-t>Services and prices</span></h2><ul class="services" id="service-list"></ul></div>
-</section>
+
+<!-- ABOUT -->
 <section class="section wrap about" id="about">
-  <h2><span data-t>About Us</span></h2><p id="about-text"></p>
+  <h2><span data-t>About Us</span></h2>
+  <p id="about-text"></p>
 </section>
+
+<!-- GALLERY -->
 <section class="section wrap" id="work">
-  <div class="head"><h2><span data-t>Recent cuts</span></h2><a href="gallery.html"><span data-t>See the full gallery</span></a></div>
+  <div class="head">
+    <h2><span data-t>Recent cuts</span></h2>
+    <a href="gallery.html">
+      <span data-t>See the full gallery</span>
+    </a>
+  </div>
+
   <div class="shots" id="home-gallery"></div>
 </section>
+
+<!-- CTA -->
 <section class="section cta">
-  <div class="wrap"><h2 data-t>Your chair is waiting</h2><p data-t>Choose a time that suits you. It takes less than a minute.</p><a class="btn" href="book.html" data-t>Book an Appointment</a></div>
-</section>
-<section class="section dark" id="contact">
-  <div class="wrap contact">
-    <div><h2><span data-t>Contact</span></h2><dl id="contact-list"></dl><a class="btn gold" href="book.html"><span data-t>Book an Appointment</span></a></div>
-    <div class="map" id="map"></div>
+  <div class="wrap">
+    <h2 data-t>Your chair is waiting</h2>
+
+    <p data-t>
+      Choose a time that suits you. It takes less than a minute.
+    </p>
+
+    <a class="btn" href="book.html" data-t>
+      Book an Appointment
+    </a>
   </div>
 </section>
+
+<!-- CONTACT -->
+<section class="section dark" id="contact">
+  <div class="wrap contact">
+
+    <div>
+      <h2><span data-t>Contact</span></h2>
+
+      <dl id="contact-list"></dl>
+
+      <a class="btn gold" href="book.html">
+        <span data-t>Book an Appointment</span>
+      </a>
+    </div>
+
+    <div class="map" id="map"></div>
+
+  </div>
+</section>
+
 </main>
+
 <footer id="footer"></footer>
+
 <script type="module" src="js/home.js"></script>
+
 </body>
 </html>
